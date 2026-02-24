@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Faculty Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Faculty Dashboard</h1>
+    <button onclick="logout()">Logout</button>
+</header>
+
+<section class="form-section">
+    <h2>Add Elective Subject</h2>
+    <form>
+        <input type="text" placeholder="Course">
+        <input type="text" placeholder="Semester">
+        <input type="text" placeholder="Subject Code">
+        <input type="text" placeholder="Subject Name">
+        <input type="text" placeholder="Proposed By">
+        <button type="button">Add Subject</button>
+    </form>
+</section>
+
+<section class="table-section">
+    <h2>Available Elective Subjects</h2>
+    <table>
+        <tr>
+            <th>Course</th>
+            <th>Semester</th>
+            <th>Subject Code</th>
+            <th>Subject Name</th>
+            <th>Proposed By</th>
+            <th>Students Selected</th>
+        </tr>
+
+
+        <tr>
+            <td>BCA</td>
+            <td>5</td>
+            <td>CS501</td>
+            <td>Artificial Intelligence</td>
+            <td>Dr. Sharma</td>
+            <td>45</td>
+        </tr>
+
+        <tr>
+            <td>BCA</td>
+            <td>5</td>
+            <td>CS502</td>
+            <td>Data Science</td>
+            <td>Dr. Mehta</td>
+            <td>38</td>
+        </tr>
+
+        <tr>
+            <td>BCA</td>
+            <td>5</td>
+            <td>CS503</td>
+            <td>Cyber Security</td>
+            <td>Dr. Rao</td>
+            <td>52</td>
+        </tr>
+
+    </table>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
